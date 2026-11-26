@@ -12,7 +12,7 @@ One commit message written at 3 AM, when the tests pass for no reason: commit â€
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (142 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (139 characters, one line, deterministic).
 
 ---
 
